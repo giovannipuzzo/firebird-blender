@@ -1,0 +1,4 @@
+*.blend1
+sortie/
+__pycache__/
+.DS_Store
